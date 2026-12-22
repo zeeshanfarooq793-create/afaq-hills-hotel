@@ -4,795 +4,618 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MARKETING PRO | Digital Marketing Management</title>
+<title>Afaq Hills Hotel | Naran</title>
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#f4f6fb;color:#202a3b}
-.sidebar{position:fixed;left:0;top:0;width:255px;height:100vh;background:#111827;color:white;padding:22px 15px;overflow-y:auto}
-.logo{font-size:23px;font-weight:900;color:#38bdf8;text-align:center;padding:15px 0 30px}
-.logo span{color:white}
-.sidebar h4{font-size:11px;color:#718096;margin:20px 10px 8px}
-.sidebar a{display:block;padding:12px 13px;margin:4px 0;color:#cbd5e1;text-decoration:none;border-radius:8px;cursor:pointer;font-size:14px}
-.sidebar a:hover,.sidebar a.active{background:#2563eb;color:white}
-.main{margin-left:255px;padding:25px}
-.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px;gap:12px}
-.topbar h1{font-size:25px}
-.user{background:white;padding:12px 17px;border-radius:9px}
-.page{display:none}
-.page.active{display:block}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:17px;margin-bottom:25px}
-.card{background:white;border-radius:12px;padding:22px;box-shadow:0 3px 12px #0000000a;border-left:4px solid #2563eb}
-.card p{font-size:13px;color:#718096;margin-bottom:12px}
-.card h2{font-size:27px}
-.card small{color:#16a34a}
-.panel{background:white;padding:23px;border-radius:12px;margin-bottom:22px;box-shadow:0 3px 12px #00000009}
-.panel h2{font-size:19px;margin-bottom:20px}
-.form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-input,select,textarea{width:100%;padding:12px;border:1px solid #d8deea;border-radius:7px;margin-bottom:13px;outline:none;background:white}
-input:focus,select:focus,textarea:focus{border-color:#2563eb}
-textarea{resize:vertical}
-button{background:#2563eb;color:white;border:none;padding:11px 16px;border-radius:7px;cursor:pointer;margin:3px}
-button:hover{opacity:.85}
-.delete{background:#dc2626}
-.green{background:#059669}
-.orange{background:#d97706}
-.table-wrap{overflow-x:auto}
-table{width:100%;border-collapse:collapse;min-width:650px}
-th,td{padding:13px;text-align:left;border-bottom:1px solid #e5e7eb;font-size:13px}
-th{background:#eff6ff;color:#334155}
-.badge{background:#dcfce7;color:#166534;padding:5px 9px;border-radius:20px;font-size:11px}
-.pending{background:#fef3c7;color:#92400e}
-.muted{color:#64748b;font-size:13px}
-.notice{background:#eff6ff;padding:15px;border-radius:8px;margin-bottom:15px}
-.bar{height:10px;background:#e5e7eb;border-radius:20px;overflow:hidden;margin:10px 0}
-.bar span{display:block;height:100%;background:#2563eb}
-.stat-row{display:flex;justify-content:space-between;margin:13px 0;font-size:14px}
-footer{text-align:center;color:#94a3b8;padding:20px}
-@media(max-width:750px){
-.sidebar{position:relative;width:100%;height:auto;padding:12px}
-.logo{padding:10px}
-.sidebar a{display:inline-block;padding:8px;font-size:11px}
-.sidebar h4{display:none}
-.main{margin:0;padding:13px}
-.form-grid{grid-template-columns:1fr}
-.topbar h1{font-size:18px}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-@media print{
-.sidebar,.topbar button{display:none}
-.main{margin:0}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f4;
+    color: #24372d;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #102e23;
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    letter-spacing: 1px;
+}
+
+.owner-name {
+    color: #d8bd7b;
+    margin-top: 5px;
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+header p:last-child {
+    margin-top: 5px;
+}
+
+/* NAVIGATION */
+nav {
+    background: #194532;
+    padding: 16px 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 13px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e5c77e;
+}
+
+/* HERO */
+.hero {
+    min-height: 520px;
+    background:
+    linear-gradient(rgba(0,0,0,.48), rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1600")
+    center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px 15px;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h2 {
+    font-family: Georgia, serif;
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #d2ad61;
+    color: #172d22;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.hero-btn:hover {
+    background: white;
+}
+
+/* GENERAL SECTIONS */
+section {
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.section-heading {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    color: #17432e;
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    color: #777;
+    margin-bottom: 35px;
+}
+
+/* ABOUT */
+.about {
+    max-width: 850px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* ROOMS */
+.rooms {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.room {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.09);
+    transition: transform .3s;
+}
+
+.room:hover {
+    transform: translateY(-7px);
+}
+
+.room img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.room-info {
+    padding: 22px;
+}
+
+.room h3 {
+    color: #194532;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #b18a3d;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* GALLERY */
+.gallery-section {
+    background: #eef2ed;
+}
+
+.gallery-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #0001;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-card h3 {
+    padding: 17px;
+    color: #194532;
+}
+
+/* FACILITIES */
+.facilities-section {
+    background: #fff;
+}
+
+.facility-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 17px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.facility {
+    background: #f3f6f1;
+    padding: 23px 12px;
+    border-radius: 12px;
+    font-weight: bold;
+    border: 1px solid #e3e9df;
+    transition: .3s;
+}
+
+.facility:hover {
+    background: #194532;
+    color: white;
+    transform: translateY(-4px);
+}
+
+/* BOOKING */
+.booking {
+    background: #edf2ed;
+}
+
+form {
+    max-width: 520px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px #0002;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+form label {
+    display: block;
+    text-align: left;
+    font-size: 14px;
+    color: #555;
+    margin-top: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #194532;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #b18a3d;
+    color: #172d22;
+}
+
+/* LOCATION */
+.location {
+    background: #f3f6f1;
+}
+
+.location-box {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #0001;
+}
+
+.location-box h3 {
+    color: #194532;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+/* FOOTER */
+footer {
+    background: #102e23;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    color: #e0c17b;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 6px;
+}
+
+/* WHATSAPP */
+.whatsapp-button {
+    position: fixed;
+    bottom: 22px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px 22px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 15px #0004;
+    z-index: 2000;
+}
+
+.whatsapp-button:hover {
+    background: #128C7E;
+}
+
+/* MOBILE DESIGN */
+@media(max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        padding: 13px 4px;
+    }
+
+    nav a {
+        margin: 0 5px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section-heading {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 45px 15px;
+    }
+
+    form {
+        padding: 20px;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<aside class="sidebar">
-<div class="logo">🚀 <span>MARKETING</span> PRO</div>
+<!-- HEADER -->
+<header>
+    <h1>Afaq Hills Hotel</h1>
+    <p class="owner-name">Zeeshan Farooq</p>
+    <p>Welcome to Beautiful Naran, Pakistan</p>
+</header>
 
-<h4>WORKSPACE</h4>
-<a class="active" onclick="showPage('dashboard',this)">🏠 Dashboard</a>
-<a onclick="showPage('clients',this)">👥 Clients</a>
-<a onclick="showPage('leads',this)">🎯 Leads Management</a>
+<!-- NAVIGATION -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#booking">Booking</a>
+</nav>
 
-<h4>MARKETING</h4>
-<a onclick="showPage('campaigns',this)">📢 Campaigns</a>
-<a onclick="showPage('social',this)">📱 Social Media</a>
-<a onclick="showPage('seo',this)">🔍 SEO Management</a>
-<a onclick="showPage('content',this)">📝 Content Calendar</a>
-<a onclick="showPage('email',this)">✉️ Email Marketing</a>
-
-<h4>BUSINESS</h4>
-<a onclick="showPage('budget',this)">💰 Budget & Expenses</a>
-<a onclick="showPage('tasks',this)">✅ Tasks</a>
-<a onclick="showPage('team',this)">👨‍💻 Team Management</a>
-
-<h4>ANALYTICS</h4>
-<a onclick="showPage('analytics',this)">📊 Analytics</a>
-<a onclick="showPage('reports',this)">📈 Reports</a>
-
-<h4>SYSTEM</h4>
-<a onclick="showPage('settings',this)">⚙️ Settings</a>
-</aside>
-
-<main class="main">
-
-<div class="topbar">
-<h1>Digital Marketing Dashboard</h1>
-<div class="user">👤 Admin Panel</div>
+<!-- HERO -->
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h2>Welcome to Afaq Hills</h2>
+        <p>Experience Comfort, Luxury & Beautiful Mountain Views in Naran</p>
+        <a href="#booking" class="hero-btn">Book Your Stay</a>
+    </div>
 </div>
 
-<!-- DASHBOARD -->
-<section id="dashboard" class="page active">
-<div class="cards">
-<div class="card"><p>Total Clients</p><h2 id="dClients">0</h2><small>Registered clients</small></div>
-<div class="card"><p>Active Campaigns</p><h2 id="dCampaigns">0</h2><small>Marketing campaigns</small></div>
-<div class="card"><p>Total Leads</p><h2 id="dLeads">0</h2><small>Potential customers</small></div>
-<div class="card"><p>Marketing Budget</p><h2 id="dBudget">Rs 0</h2><small>Campaign expenses</small></div>
-<div class="card"><p>Revenue</p><h2 id="dRevenue">Rs 0</h2><small>Recorded revenue</small></div>
-<div class="card"><p>Pending Tasks</p><h2 id="dTasks">0</h2><small>Work to complete</small></div>
-</div>
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-heading">About Our Hotel</h2>
+    <p class="section-subtitle">Your Beautiful Stay in Naran</p>
 
-<div class="panel">
-<h2>Welcome to MARKETING PRO 🚀</h2>
-<p class="muted">A professional workspace for managing digital marketing activities, clients, leads, advertisements, content, SEO and business performance.</p>
-</div>
-
-<div class="panel">
-<h2>Campaign Performance</h2>
-<div class="stat-row"><span>Facebook Marketing</span><strong id="fbCount">0</strong></div>
-<div class="bar"><span id="fbBar" style="width:0%"></span></div>
-<div class="stat-row"><span>Instagram Marketing</span><strong id="igCount">0</strong></div>
-<div class="bar"><span id="igBar" style="width:0%"></span></div>
-<div class="stat-row"><span>Google Advertising</span><strong id="ggCount">0</strong></div>
-<div class="bar"><span id="ggBar" style="width:0%"></span></div>
-</div>
-
-<div class="panel">
-<h2>Recent Campaigns</h2>
-<div class="table-wrap"><table>
-<thead><tr><th>Campaign</th><th>Platform</th><th>Budget</th><th>Status</th></tr></thead>
-<tbody id="recentCampaigns"></tbody>
-</table></div>
-</div>
+    <div class="about">
+        Welcome to Afaq Hills Hotel.
+        Enjoy comfortable rooms, beautiful mountain views
+        and a memorable stay in Naran, Pakistan.
+        We look forward to welcoming you.
+    </div>
 </section>
 
-<!-- CLIENTS -->
-<section id="clients" class="page">
-<div class="panel">
-<h2>Add New Client</h2>
-<div class="form-grid">
-<input id="clientName" placeholder="Client / Company Name">
-<input id="clientEmail" type="email" placeholder="Email Address">
-<input id="clientPhone" placeholder="Phone Number">
-<input id="clientBusiness" placeholder="Business Type">
-<input id="clientCity" placeholder="City">
-<select id="clientStatus"><option>Active</option><option>Inactive</option></select>
-</div>
-<button onclick="addClient()">Add Client</button>
-</div>
-<div class="panel">
-<h2>Client Database</h2>
-<div class="table-wrap"><table>
-<thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Business</th><th>City</th><th>Status</th><th>Action</th></tr></thead>
-<tbody id="clientTable"></tbody>
-</table></div>
-</div>
+<!-- ROOMS -->
+<section id="rooms">
+    <h2 class="section-heading">Our Rooms</h2>
+    <p class="section-subtitle">Choose Your Perfect Stay</p>
+
+    <div class="rooms">
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=700" alt="Single Room">
+            <div class="room-info">
+                <h3>Single Room</h3>
+                <p class="price">Rs. 8,000 / Night</p>
+                <p>Comfortable room for one or two guests.</p>
+            </div>
+        </div>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=700" alt="Family Room">
+            <div class="room-info">
+                <h3>Family Room</h3>
+                <p class="price">Rs. 10,500 / Night</p>
+                <p>Spacious room for families.</p>
+            </div>
+        </div>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1518732714860-b62714ce0c59?w=700" alt="Deluxe Room">
+            <div class="room-info">
+                <h3>Deluxe Room</h3>
+                <p class="price">Rs. 15,000 / Night</p>
+                <p>Enjoy a relaxing mountain stay.</p>
+            </div>
+        </div>
+
+    </div>
 </section>
 
-<!-- LEADS -->
-<section id="leads" class="page">
-<div class="panel">
-<h2>Lead Generation Management</h2>
-<div class="form-grid">
-<input id="leadName" placeholder="Lead Name">
-<input id="leadPhone" placeholder="Phone">
-<input id="leadEmail" placeholder="Email">
-<select id="leadSource"><option>Facebook</option><option>Instagram</option><option>Google</option><option>Website</option><option>Referral</option><option>Other</option></select>
-<select id="leadStatus"><option>New</option><option>Contacted</option><option>Interested</option><option>Converted</option><option>Lost</option></select>
-<input id="leadValue" type="number" placeholder="Potential Sale Value">
-</div>
-<button onclick="addLead()">Add Lead</button>
-</div>
-<div class="panel">
-<h2>Lead Records</h2>
-<div class="table-wrap"><table>
-<thead><tr><th>Name</th><th>Phone</th><th>Source</th><th>Value</th><th>Status</th><th>Action</th></tr></thead>
-<tbody id="leadTable"></tbody>
-</table></div>
-</div>
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+    <h2 class="section-heading">Our Beautiful Gallery</h2>
+    <p class="section-subtitle">Explore the Beauty of Afaq Hills Hotel, Naran</p>
+
+    <div class="rooms">
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=700" alt="Mountain View">
+            <h3>Beautiful Mountain View</h3>
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=700" alt="Luxury Hotel">
+            <h3>Luxury Hotel</h3>
+        </div>
+
+        <div class="gallery-card">
+            <img src="https://images.unsplash.com/photo-1518732714860-b62714ce0c59?w=700" alt="Nature">
+            <h3>Nature & Relaxation</h3>
+        </div>
+
+    </div>
 </section>
 
-<!-- CAMPAIGNS -->
-<section id="campaigns" class="page">
-<div class="panel">
-<h2>Create Marketing Campaign</h2>
-<div class="form-grid">
-<input id="campaignName" placeholder="Campaign Name">
-<select id="campaignPlatform"><option>Facebook</option><option>Instagram</option><option>Google Ads</option><option>YouTube</option><option>TikTok</option><option>LinkedIn</option></select>
-<input id="campaignBudget" type="number" placeholder="Campaign Budget">
-<input id="campaignStart" type="date">
-<input id="campaignEnd" type="date">
-<select id="campaignStatus"><option>Active</option><option>Pending</option><option>Completed</option><option>Paused</option></select>
-<input id="campaignGoal" placeholder="Campaign Goal">
-</div>
-<button onclick="addCampaign()">Launch Campaign Record</button>
-</div>
-<div class="panel">
-<h2>All Campaigns</h2>
-<div class="table-wrap"><table>
-<thead><tr><th>Campaign</th><th>Platform</th><th>Budget</th><th>Start</th><th>End</th><th>Status</th><th>Action</th></tr></thead>
-<tbody id="campaignTable"></tbody>
-</table></div>
-</div>
+<!-- FACILITIES -->
+<section class="facilities-section" id="facilities">
+    <h2 class="section-heading">Our Hotel Facilities</h2>
+    <p class="section-subtitle">Comfort & Convenience for Our Guests</p>
+
+    <div class="facility-list">
+        <div class="facility">🛏️ Comfortable Rooms</div>
+        <div class="facility">📶 Free WiFi</div>
+        <div class="facility">💡 24/7 Electricity</div>
+        <div class="facility">🛡️ Guest Safety & Security</div>
+        <div class="facility">🚗 Free Parking</div>
+        <div class="facility">🍽️ Food Service</div>
+        <div class="facility">🚿 Hot Water</div>
+        <div class="facility">🏔️ Beautiful Mountain Views</div>
+        <div class="facility">👨‍👩‍👧 Family Friendly</div>
+        <div class="facility">🧹 Clean Rooms</div>
+        <div class="facility">📞 24/7 Guest Support</div>
+    </div>
 </section>
 
-<!-- SOCIAL MEDIA -->
-<section id="social" class="page">
-<div class="panel">
-<h2>Social Media Management</h2>
-<div class="form-grid">
-<select id="socialPlatform"><option>Facebook</option><option>Instagram</option><option>TikTok</option><option>YouTube</option><option>LinkedIn</option></select>
-<input id="socialAccount" placeholder="Account / Page Name">
-<input id="socialFollowers" type="number" placeholder="Followers">
-<input id="socialReach" type="number" placeholder="Monthly Reach">
-<input id="socialEngagement" type="number" placeholder="Engagements">
-</div>
-<button onclick="addSocial()">Save Social Account</button>
-</div>
-<div class="panel">
-<h2>Social Media Accounts</h2>
-<div class="table-wrap"><table>
-<thead><tr><th>Platform</th><th>Account</th><th>Followers</th><th>Reach</th><th>Engagement</th><th>Action</th></tr></thead>
-<tbody id="socialTable"></tbody>
-</table></div>
-</div>
+<!-- BOOKING -->
+<section class="booking" id="booking">
+    <h2 class="section-heading">Book Your Room</h2>
+    <p class="section-subtitle">Send Your Booking Request on WhatsApp</p>
+
+    <form id="bookingForm">
+
+        <input type="text" id="name"
+        placeholder="Your Full Name" required>
+
+        <input type="tel" id="phone"
+        placeholder="Your Mobile Number" required>
+
+        <label>Check-in Date</label>
+        <input type="date" id="checkin" required>
+
+        <label>Check-out Date</label>
+        <input type="date" id="checkout" required>
+
+        <select id="guests" required>
+            <option value="">Number of Guests</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5</option>
+            <option>6+</option>
+        </select>
+
+        <select id="room" required>
+            <option value="">Choose Your Room</option>
+            <option>Single Room</option>
+            <option>Family Room</option>
+            <option>Deluxe Room</option>
+        </select>
+
+        <button type="submit">Book Now on WhatsApp</button>
+
+    </form>
 </section>
 
-<!-- SEO -->
-<section id="seo" class="page">
-<div class="panel">
-<h2>SEO & Keyword Research</h2>
-<div class="form-grid">
-<input id="seoWebsite" placeholder="Website URL">
-<input id="seoKeyword" placeholder="Target Keyword">
-<input id="seoRank" type="number" placeholder="Google Position">
-<input id="seoVolume" type="number" placeholder="Search Volume">
-<select id="seoStatus"><option>Tracking</option><option>Improving</option><option>Completed</option></select>
-</div>
-<button onclick="addSEO()">Add Keyword</button>
-</div>
-<div class="panel">
-<h2>Keyword Tracking</h2>
-<div class="table-wrap"><table>
-<thead><tr><th>Website</th><th>Keyword</th><th>Position</th><th>Search Volume</th><th>Status</th><th>Action</th></tr></thead>
-<tbody id="seoTable"></tbody>
-</table></div>
-</div>
+<!-- LOCATION -->
+<section class="location">
+    <h2 class="section-heading">Find Our Location</h2>
+
+    <div class="location-box">
+        <h3>📍 Afaq Hills Hotel</h3>
+        <p>Naran Bypass Road, Near Jovial Gold Hotel, Naran</p>
+    </div>
 </section>
 
-<!-- CONTENT -->
-<section id="content" class="page">
-<div class="panel">
-<h2>Content Marketing Calendar</h2>
-<input id="contentTitle" placeholder="Post Title">
-<select id="contentPlatform"><option>Facebook</option><option>Instagram</option><option>LinkedIn</option><option>YouTube</option><option>Blog</option></select>
-<input id="contentDate" type="date">
-<select id="contentType"><option>Image</option><option>Video</option><option>Reel</option><option>Blog</option><option>Story</option></select>
-<select id="contentStatus"><option>Idea</option><option>In Progress</option><option>Scheduled</option><option>Published</option></select>
-<textarea id="contentDescription" placeholder="Content Description"></textarea>
-<button onclick="addContent()">Save Content</button>
-</div>
-<div class="panel">
-<h2>Content Calendar Records</h2>
-<div class="table-wrap"><table>
-<thead><tr><th>Title</th><th>Platform</th><th>Date</th><th>Type</th><th>Status</th><th>Action</th></tr></thead>
-<tbody id="contentTable"></tbody>
-</table></div>
-</div>
-</section>
+<!-- FOOTER -->
+<footer>
+    <h3>Afaq Hills Hotel</h3>
+    <p>Naran Bypass Road, Near Jovial Gold Hotel, Naran</p>
+    <p>Owner: Zeeshan Farooq</p>
+    <p>© 2026 Afaq Hills Hotel. All Rights Reserved.</p>
+</footer>
 
-<!-- EMAIL -->
-<section id="email" class="page">
-<div class="panel">
-<h2>Email Marketing Campaign</h2>
-<input id="emailCampaign" placeholder="Email Campaign Name">
-<input id="emailSubject" placeholder="Email Subject">
-<input id="emailAudience" type="number" placeholder="Number of Recipients">
-<textarea id="emailMessage" placeholder="Email Message"></textarea>
-<button onclick="addEmail()">Save Email Campaign</button>
-</div>
-<div class="panel">
-<h2>Email Campaign Records</h2>
-<div class="table-wrap"><table>
-<thead><tr><th>Campaign</th><th>Subject</th><th>Audience</th><th>Message</th><th>Action</th></tr></thead>
-<tbody id="emailTable"></tbody>
-</table></div>
-</div>
-</section>
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/923440933363?text=Assalam-o-Alaikum%2C%20I%20want%20to%20book%20a%20room."
+   class="whatsapp-button"
+   target="_blank"
+   rel="noopener">
+   WhatsApp
+</a>
 
-<!-- BUDGET -->
-<section id="budget" class="page">
-<div class="panel">
-<h2>Marketing Budget & Expenses</h2>
-<div class="form-grid">
-<input id="expenseName" placeholder="Expense Name">
-<select id="expenseType"><option>Advertisement</option><option>Content Creation</option><option>SEO</option><option>Software</option><option>Other</option></select>
-<input id="expenseAmount" type="number" placeholder="Expense Amount">
-<input id="expenseDate" type="date">
-</div>
-<button onclick="addExpense()">Record Expense</button>
-</div>
-<div class="panel">
-<h2>Revenue Management</h2>
-<input id="revenueName" placeholder="Revenue Source / Client">
-<input id="revenueAmount" type="number" placeholder="Revenue Amount">
-<input id="revenueDate" type="date">
-<button class="green" onclick="addRevenue()">Add Revenue</button>
-</div>
-<div class="panel">
-<h2>Financial Records</h2>
-<div class="cards">
-<div class="card"><p>Total Expenses</p><h2 id="totalExpense">Rs 0</h2></div>
-<div class="card"><p>Total Revenue</p><h2 id="totalRevenue">Rs 0</h2></div>
-<div class="card"><p>Net Profit</p><h2 id="netProfit">Rs 0</h2></div>
-</div>
-<div class="table-wrap"><table>
-<thead><tr><th>Type</th><th>Description</th><th>Amount</th><th>Date</th><th>Action</th></tr></thead>
-<tbody id="financeTable"></tbody>
-</table></div>
-</div>
-</section>
-
-<!-- TASKS -->
-<section id="tasks" class="page">
-<div class="panel">
-<h2>Task Management</h2>
-<input id="taskTitle" placeholder="Task Title">
-<input id="taskAssignee" placeholder="Assigned To">
-<input id="taskDeadline" type="date">
-<select id="taskPriority"><option>High</option><option>Medium</option><option>Low</option></select>
-<select id="taskStatus"><option>Pending</option><option>In Progress</option><option>Completed</option></select>
-<button onclick="addTask()">Create Task</button>
-</div>
-<div class="panel">
-<h2>Team Tasks</h2>
-<div class="table-wrap"><table>
-<thead><tr><th>Task</th><th>Assigned To</th><th>Deadline</th><th>Priority</th><th>Status</th><th>Action</th></tr></thead>
-<tbody id="taskTable"></tbody>
-</table></div>
-</div>
-</section>
-
-<!-- TEAM -->
-<section id="team" class="page">
-<div class="panel">
-<h2>Team Management</h2>
-<input id="memberName" placeholder="Employee Name">
-<input id="memberEmail" type="email" placeholder="Email">
-<input id="memberRole" placeholder="Job Role">
-<input id="memberPhone" placeholder="Phone">
-<button onclick="addMember()">Add Team Member</button>
-</div>
-<div class="panel">
-<h2>Team Directory</h2>
-<div class="table-wrap"><table>
-<thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Phone</th><th>Action</th></tr></thead>
-<tbody id="teamTable"></tbody>
-</table></div>
-</div>
-</section>
-
-<!-- ANALYTICS -->
-<section id="analytics" class="page">
-<div class="panel">
-<h2>Marketing Analytics</h2>
-<div class="cards">
-<div class="card"><p>Total Leads</p><h2 id="aLeads">0</h2></div>
-<div class="card"><p>Converted Leads</p><h2 id="aConverted">0</h2></div>
-<div class="card"><p>Conversion Rate</p><h2 id="aRate">0%</h2></div>
-<div class="card"><p>Social Followers</p><h2 id="aFollowers">0</h2></div>
-</div>
-<div class="notice">Conversion Rate = Converted Leads ÷ Total Leads × 100</div>
-<h3>Platform Campaign Distribution</h3>
-<div id="platformStats"></div>
-</div>
-</section>
-
-<!-- REPORTS -->
-<section id="reports" class="page">
-<div class="panel">
-<h2>Business Reports</h2>
-<p class="muted">Download your marketing database or print the current dashboard report.</p>
-<br>
-<button onclick="exportCSV()">Export Clients CSV</button>
-<button class="green" onclick="exportBackup()">Download Full Backup</button>
-<button class="orange" onclick="window.print()">Print Report</button>
-</div>
-</section>
-
-<!-- SETTINGS -->
-<section id="settings" class="page">
-<div class="panel">
-<h2>Agency Settings</h2>
-<input id="agencyName" placeholder="Agency Name">
-<input id="agencyEmail" placeholder="Agency Email">
-<input id="agencyPhone" placeholder="Contact Number">
-<input id="agencyWebsite" placeholder="Website URL">
-<button onclick="saveSettings()">Save Settings</button>
-<p id="settingMessage"></p>
-</div>
-<div class="panel">
-<h2>Database Management</h2>
-<button class="green" onclick="exportBackup()">Backup Data</button>
-<button class="delete" onclick="resetData()">Delete All Data</button>
-</div>
-</section>
-
-<footer>MARKETING PRO © 2026 | Digital Marketing Management System</footer>
-</main>
-
+<!-- BOOKING SCRIPT -->
 <script>
+document.getElementById("bookingForm")
+.addEventListener("submit", function(e) {
 
-// LOCAL DATABASE
-const tables=[
-"clients","leads","campaigns","social","seo",
-"content","emails","expenses","revenues",
-"tasks","team"
-];
+    e.preventDefault();
 
-let db={};
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const checkin = document.getElementById("checkin").value;
+    const checkout = document.getElementById("checkout").value;
+    const guests = document.getElementById("guests").value;
+    const room = document.getElementById("room").value;
 
-tables.forEach(k=>{
-try{db[k]=JSON.parse(localStorage.getItem("mp_"+k))||[]}
-catch(e){db[k]=[]}
+    if (checkout <= checkin) {
+        alert("Check-out date must be after check-in date.");
+        return;
+    }
+
+    const message =
+        "Hotel Booking Request\n" +
+        "Name: " + name + "\n" +
+        "Phone: " + phone + "\n" +
+        "Check-in: " + checkin + "\n" +
+        "Check-out: " + checkout + "\n" +
+        "Guests: " + guests + "\n" +
+        "Room: " + room;
+
+    const hotelNumber = "923440933363";
+
+    window.open(
+        "https://wa.me/" + hotelNumber +
+        "?text=" + encodeURIComponent(message),
+        "_blank"
+    );
 });
-
-function save(){
-tables.forEach(k=>{
-localStorage.setItem("mp_"+k,JSON.stringify(db[k]));
-});
-}
-
-function safe(v){
-return String(v??"").replace(/[&<>"']/g,c=>({
-"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
-}[c]));
-}
-
-function showPage(id,el){
-document.querySelectorAll(".page").forEach(x=>x.classList.remove("active"));
-document.getElementById(id).classList.add("active");
-document.querySelectorAll(".sidebar a").forEach(x=>x.classList.remove("active"));
-el.classList.add("active");
-renderAll();
-}
-
-// CLIENTS
-function addClient(){
-if(!clientName.value.trim())return alert("Enter client name");
-db.clients.push({
-name:clientName.value,email:clientEmail.value,
-phone:clientPhone.value,business:clientBusiness.value,
-city:clientCity.value,status:clientStatus.value
-});
-save();renderAll();
-clientName.value=clientEmail.value=clientPhone.value="";
-clientBusiness.value=clientCity.value="";
-}
-
-function renderClients(){
-clientTable.innerHTML=db.clients.map((x,i)=>`
-<tr><td>${safe(x.name)}</td><td>${safe(x.email)}</td>
-<td>${safe(x.phone)}</td><td>${safe(x.business)}</td>
-<td>${safe(x.city)}</td><td>${safe(x.status)}</td>
-<td><button class="delete" onclick="remove('clients',${i})">Delete</button></td></tr>
-`).join("");
-}
-
-// LEADS
-function addLead(){
-if(!leadName.value.trim())return alert("Enter lead name");
-db.leads.push({
-name:leadName.value,phone:leadPhone.value,email:leadEmail.value,
-source:leadSource.value,status:leadStatus.value,
-value:Number(leadValue.value)||0
-});
-save();renderAll();
-leadName.value=leadPhone.value=leadEmail.value=leadValue.value="";
-}
-
-function renderLeads(){
-leadTable.innerHTML=db.leads.map((x,i)=>`
-<tr><td>${safe(x.name)}</td><td>${safe(x.phone)}</td>
-<td>${safe(x.source)}</td><td>Rs ${x.value}</td>
-<td>${safe(x.status)}</td>
-<td><button class="delete" onclick="remove('leads',${i})">Delete</button></td></tr>
-`).join("");
-}
-
-// CAMPAIGNS
-function addCampaign(){
-if(!campaignName.value.trim())return alert("Enter campaign name");
-db.campaigns.push({
-name:campaignName.value,platform:campaignPlatform.value,
-budget:Number(campaignBudget.value)||0,
-start:campaignStart.value,end:campaignEnd.value,
-status:campaignStatus.value,goal:campaignGoal.value
-});
-save();renderAll();
-campaignName.value=campaignBudget.value=campaignStart.value="";
-campaignEnd.value=campaignGoal.value="";
-}
-
-function renderCampaigns(){
-campaignTable.innerHTML=db.campaigns.map((x,i)=>`
-<tr><td>${safe(x.name)}</td><td>${safe(x.platform)}</td>
-<td>Rs ${x.budget}</td><td>${safe(x.start)}</td>
-<td>${safe(x.end)}</td><td>${safe(x.status)}</td>
-<td><button class="delete" onclick="remove('campaigns',${i})">Delete</button></td></tr>
-`).join("");
-recentCampaigns.innerHTML=db.campaigns.slice(-5).reverse().map(x=>`
-<tr><td>${safe(x.name)}</td><td>${safe(x.platform)}</td>
-<td>Rs ${x.budget}</td><td>${safe(x.status)}</td></tr>
-`).join("");
-}
-
-// SOCIAL MEDIA
-function addSocial(){
-if(!socialAccount.value.trim())return alert("Enter account name");
-db.social.push({
-platform:socialPlatform.value,account:socialAccount.value,
-followers:Number(socialFollowers.value)||0,
-reach:Number(socialReach.value)||0,
-engagement:Number(socialEngagement.value)||0
-});
-save();renderAll();
-socialAccount.value=socialFollowers.value=socialReach.value=socialEngagement.value="";
-}
-
-function renderSocial(){
-socialTable.innerHTML=db.social.map((x,i)=>`
-<tr><td>${safe(x.platform)}</td><td>${safe(x.account)}</td>
-<td>${x.followers.toLocaleString()}</td><td>${x.reach.toLocaleString()}</td>
-<td>${x.engagement.toLocaleString()}</td>
-<td><button class="delete" onclick="remove('social',${i})">Delete</button></td></tr>
-`).join("");
-}
-
-// SEO
-function addSEO(){
-if(!seoKeyword.value.trim())return alert("Enter keyword");
-db.seo.push({
-website:seoWebsite.value,keyword:seoKeyword.value,
-rank:Number(seoRank.value)||0,
-volume:Number(seoVolume.value)||0,status:seoStatus.value
-});
-save();renderAll();
-seoWebsite.value=seoKeyword.value=seoRank.value=seoVolume.value="";
-}
-
-function renderSEO(){
-seoTable.innerHTML=db.seo.map((x,i)=>`
-<tr><td>${safe(x.website)}</td><td>${safe(x.keyword)}</td>
-<td>${x.rank}</td><td>${x.volume}</td><td>${safe(x.status)}</td>
-<td><button class="delete" onclick="remove('seo',${i})">Delete</button></td></tr>
-`).join("");
-}
-
-// CONTENT
-function addContent(){
-if(!contentTitle.value.trim())return alert("Enter content title");
-db.content.push({
-title:contentTitle.value,platform:contentPlatform.value,
-date:contentDate.value,type:contentType.value,
-status:contentStatus.value,description:contentDescription.value
-});
-save();renderAll();
-contentTitle.value=contentDate.value=contentDescription.value="";
-}
-
-function renderContent(){
-contentTable.innerHTML=db.content.map((x,i)=>`
-<tr><td>${safe(x.title)}</td><td>${safe(x.platform)}</td>
-<td>${safe(x.date)}</td><td>${safe(x.type)}</td>
-<td>${safe(x.status)}</td>
-<td><button class="delete" onclick="remove('content',${i})">Delete</button></td></tr>
-`).join("");
-}
-
-// EMAIL
-function addEmail(){
-if(!emailCampaign.value.trim())return alert("Enter campaign name");
-db.emails.push({
-name:emailCampaign.value,subject:emailSubject.value,
-audience:Number(emailAudience.value)||0,message:emailMessage.value
-});
-save();renderAll();
-emailCampaign.value=emailSubject.value=emailAudience.value=emailMessage.value="";
-}
-
-function renderEmails(){
-emailTable.innerHTML=db.emails.map((x,i)=>`
-<tr><td>${safe(x.name)}</td><td>${safe(x.subject)}</td>
-<td>${x.audience}</td><td>${safe(x.message)}</td>
-<td><button class="delete" onclick="remove('emails',${i})">Delete</button></td></tr>
-`).join("");
-}
-
-// FINANCE
-function addExpense(){
-if(!expenseName.value.trim()||Number(expenseAmount.value)<=0)return alert("Enter valid expense");
-db.expenses.push({
-name:expenseName.value,type:expenseType.value,
-amount:Number(expenseAmount.value),date:expenseDate.value
-});
-save();renderAll();
-expenseName.value=expenseAmount.value=expenseDate.value="";
-}
-
-function addRevenue(){
-if(!revenueName.value.trim()||Number(revenueAmount.value)<=0)return alert("Enter valid revenue");
-db.revenues.push({
-name:revenueName.value,amount:Number(revenueAmount.value),
-date:revenueDate.value
-});
-save();renderAll();
-revenueName.value=revenueAmount.value=revenueDate.value="";
-}
-
-function renderFinance(){
-let ex=db.expenses.reduce((a,x)=>a+x.amount,0);
-let rev=db.revenues.reduce((a,x)=>a+x.amount,0);
-totalExpense.innerText="Rs "+ex.toLocaleString();
-totalRevenue.innerText="Rs "+rev.toLocaleString();
-netProfit.innerText="Rs "+(rev-ex).toLocaleString();
-
-financeTable.innerHTML=[
-...db.expenses.map((x,i)=>({...x,label:"Expense",key:"expenses",index:i})),
-...db.revenues.map((x,i)=>({...x,label:"Revenue",key:"revenues",index:i}))
-].map(x=>`
-<tr><td>${x.label}</td><td>${safe(x.name)}</td>
-<td>Rs ${x.amount}</td><td>${safe(x.date)}</td>
-<td><button class="delete" onclick="remove('${x.key}',${x.index})">Delete</button></td></tr>
-`).join("");
-}
-
-// TASKS
-function addTask(){
-if(!taskTitle.value.trim())return alert("Enter task title");
-db.tasks.push({
-title:taskTitle.value,assignee:taskAssignee.value,
-deadline:taskDeadline.value,priority:taskPriority.value,
-status:taskStatus.value
-});
-save();renderAll();
-taskTitle.value=taskAssignee.value=taskDeadline.value="";
-}
-
-function renderTasks(){
-taskTable.innerHTML=db.tasks.map((x,i)=>`
-<tr><td>${safe(x.title)}</td><td>${safe(x.assignee)}</td>
-<td>${safe(x.deadline)}</td><td>${safe(x.priority)}</td>
-<td>${safe(x.status)}</td>
-<td><button class="green" onclick="completeTask(${i})">Complete</button>
-<button class="delete" onclick="remove('tasks',${i})">Delete</button></td></tr>
-`).join("");
-}
-
-function completeTask(i){
-db.tasks[i].status="Completed";
-save();renderAll();
-}
-
-// TEAM
-function addMember(){
-if(!memberName.value.trim())return alert("Enter team member name");
-db.team.push({
-name:memberName.value,email:memberEmail.value,
-role:memberRole.value,phone:memberPhone.value
-});
-save();renderAll();
-memberName.value=memberEmail.value=memberRole.value=memberPhone.value="";
-}
-
-function renderTeam(){
-teamTable.innerHTML=db.team.map((x,i)=>`
-<tr><td>${safe(x.name)}</td><td>${safe(x.email)}</td>
-<td>${safe(x.role)}</td><td>${safe(x.phone)}</td>
-<td><button class="delete" onclick="remove('team',${i})">Delete</button></td></tr>
-`).join("");
-}
-
-// ANALYTICS
-function renderAnalytics(){
-let total=db.leads.length;
-let converted=db.leads.filter(x=>x.status==="Converted").length;
-let rate=total?converted/total*100:0;
-aLeads.innerText=total;
-aConverted.innerText=converted;
-aRate.innerText=rate.toFixed(1)+"%";
-aFollowers.innerText=db.social.reduce((a,x)=>a+x.followers,0).toLocaleString();
-
-let platforms=["Facebook","Instagram","Google Ads","YouTube","TikTok","LinkedIn"];
-platformStats.innerHTML=platforms.map(p=>{
-let n=db.campaigns.filter(x=>x.platform===p).length;
-let percent=db.campaigns.length?n/db.campaigns.length*100:0;
-return `<div class="stat-row"><span>${p}</span><strong>${n}</strong></div>
-<div class="bar"><span style="width:${percent}%"></span></div>`;
-}).join("");
-}
-
-// DASHBOARD
-function renderDashboard(){
-dClients.innerText=db.clients.length;
-dCampaigns.innerText=db.campaigns.filter(x=>x.status==="Active").length;
-dLeads.innerText=db.leads.length;
-dBudget.innerText="Rs "+db.campaigns.reduce((a,x)=>a+x.budget,0).toLocaleString();
-dRevenue.innerText="Rs "+db.revenues.reduce((a,x)=>a+x.amount,0).toLocaleString();
-dTasks.innerText=db.tasks.filter(x=>x.status!=="Completed").length;
-
-let platform=(p)=>db.campaigns.filter(x=>x.platform===p).length;
-let fb=platform("Facebook"),ig=platform("Instagram"),gg=platform("Google Ads");
-fbCount.innerText=fb;
-igCount.innerText=ig;
-ggCount.innerText=gg;
-let max=Math.max(1,fb,ig,gg);
-fbBar.style.width=(fb/max*100)+"%";
-igBar.style.width=(ig/max*100)+"%";
-ggBar.style.width=(gg/max*100)+"%";
-}
-
-// DELETE
-function remove(key,i){
-if(confirm("Are you sure you want to delete this record?")){
-db[key].splice(i,1);save();renderAll();
-}
-}
-
-// CSV EXPORT
-function exportCSV(){
-let rows=[["Name","Email","Phone","Business","City","Status"]];
-db.clients.forEach(x=>rows.push([x.name,x.email,x.phone,x.business,x.city,x.status]));
-let csv=rows.map(r=>r.map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(",")).join("\n");
-download("marketing-clients.csv","\uFEFF"+csv,"text/csv");
-}
-
-// BACKUP
-function exportBackup(){
-download("marketing-pro-backup.json",JSON.stringify(db,null,2),"application/json");
-}
-
-function download(filename,data,type){
-let blob=new Blob([data],{type});
-let url=URL.createObjectURL(blob);
-let a=document.createElement("a");
-a.href=url;a.download=filename;a.click();
-URL.revokeObjectURL(url);
-}
-
-// SETTINGS
-let savedSettings=JSON.parse(localStorage.getItem("mp_settings")||"{}");
-agencyName.value=savedSettings.name||"";
-agencyEmail.value=savedSettings.email||"";
-agencyPhone.value=savedSettings.phone||"";
-agencyWebsite.value=savedSettings.website||"";
-
-function saveSettings(){
-let s={
-name:agencyName.value,email:agencyEmail.value,
-phone:agencyPhone.value,website:agencyWebsite.value
-};
-localStorage.setItem("mp_settings",JSON.stringify(s));
-settingMessage.innerText="Settings saved successfully!";
-}
-
-// RESET
-function resetData(){
-if(confirm("WARNING: All marketing data will be deleted permanently from this browser. Continue?")){
-tables.forEach(k=>db[k]=[]);
-save();renderAll();
-}
-}
-
-// REFRESH ALL
-function renderAll(){
-renderClients();
-renderLeads();
-renderCampaigns();
-renderSocial();
-renderSEO();
-renderContent();
-renderEmails();
-renderFinance();
-renderTasks();
-renderTeam();
-renderAnalytics();
-renderDashboard();
-}
-
-renderAll();
-
 </script>
+
 </body>
 </html>
