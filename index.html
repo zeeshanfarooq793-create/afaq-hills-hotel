@@ -4,270 +4,887 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AFAQ HILLS HOTEL NARAN</title>
+<meta name="description" content="Afaq Hills Hotel Naran - Comfortable rooms, beautiful mountain views, family hospitality and hotel facilities in Naran, Pakistan.">
+<meta name="keywords" content="Afaq Hills Hotel, Naran Hotel, Naran Rooms, Hotel Booking, Kaghan Valley">
+<meta name="author" content="Zeeshan Farooq">
+<title>Afaq Hills Hotel | Naran Pakistan</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
+:root {
+ --green:#153e32;
+ --dark:#102b24;
+ --gold:#c9a66b;
+ --cream:#f7f5ef;
+ --white:#ffffff;
+ --gray:#777e79;
+ --light:#e9eee9;
+ --shadow:0 12px 35px rgba(0,0,0,.10);
+}
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#f5f7f5;color:#26352d}
-header{
-background:#102d24;color:white;padding:20px 7%;
-display:flex;justify-content:space-between;align-items:center;
-flex-wrap:wrap;gap:15px
+body{
+ font-family:'DM Sans',sans-serif;
+ background:var(--cream);
+ color:#26352e;
+ line-height:1.7;
 }
-.logo{font-size:25px;font-weight:bold;color:#e5c17a}
-nav a{color:white;text-decoration:none;margin:10px;font-size:14px}
-nav a:hover{color:#e5c17a}
-.hero{
-height:570px;background:linear-gradient(#0008,#0008),
-url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1800');
-background-size:cover;background-position:center;
-display:flex;align-items:center;justify-content:center;
-text-align:center;color:white;padding:20px
+a{text-decoration:none;color:inherit}
+img{width:100%;display:block}
+button,input,select,textarea{font:inherit}
+.container{width:90%;max-width:1200px;margin:auto}
+.section{padding:90px 0}
+.section-heading{text-align:center;margin-bottom:45px}
+.section-heading span{
+ color:var(--gold);font-weight:800;letter-spacing:3px;
+ text-transform:uppercase;font-size:12px
 }
-.hero h1{font-size:48px;margin-bottom:18px}
-.hero p{font-size:19px;line-height:1.7}
+.section-heading h2{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(30px,4vw,44px);
+ color:var(--green);margin:10px 0
+}
+.section-heading p{color:var(--gray);max-width:650px;margin:auto}
 .btn{
-display:inline-block;background:#c49b53;color:#fff;
-padding:14px 25px;text-decoration:none;border-radius:5px;
-margin:20px 5px;font-weight:bold
+ display:inline-block;background:var(--gold);color:#182b22;
+ padding:13px 25px;border-radius:5px;font-weight:800;
+ border:1px solid var(--gold);transition:.3s;cursor:pointer
 }
-section{padding:65px 7%;text-align:center}
-.heading{font-size:32px;color:#153b2c;margin-bottom:15px}
-.sub{color:#777;margin-bottom:35px;line-height:1.7}
-.about{max-width:850px;margin:auto;line-height:1.9;font-size:16px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px}
-.card{
-background:white;border-radius:10px;overflow:hidden;
-box-shadow:0 4px 18px #0001;text-align:left
+.btn:hover{background:transparent;color:var(--gold)}
+.btn-outline{
+ background:transparent;color:white;border-color:white
 }
-.card img{width:100%;height:190px;object-fit:cover}
-.card h3{padding:15px 15px 5px;color:#17442f}
-.card p{padding:5px 15px 20px;color:#666;line-height:1.6}
-.facility{text-align:center}
-.facility img{height:170px}
-.gallery img{width:100%;height:220px;object-fit:cover;border-radius:9px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.contact{background:#173c2d;color:white}
-.contact .heading{color:#e5c17a}
-.contact p{line-height:2;font-size:16px}
-footer{background:#0d211a;color:white;text-align:center;padding:25px}
-footer span{color:#e5c17a}
-@media(max-width:650px){
-header{justify-content:center;text-align:center}
-nav{display:flex;justify-content:center;flex-wrap:wrap}
-nav a{margin:7px;font-size:13px}
-.hero{height:480px}
-.hero h1{font-size:34px}
-section{padding:48px 5%}
-.heading{font-size:27px}
+.btn-outline:hover{background:white;color:var(--green)}
+/* TOP BAR */
+.topbar{background:var(--dark);color:#fff;padding:9px 0;font-size:12px}
+.topbar .container{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+/* NAVIGATION */
+header{
+ background:white;position:sticky;top:0;z-index:1000;
+ box-shadow:0 3px 15px rgba(0,0,0,.06)
+}
+.navbar{height:82px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-icon{
+ width:45px;height:45px;border:2px solid var(--gold);
+ color:var(--green);display:grid;place-items:center;
+ border-radius:50%;font-size:22px
+}
+.logo h2{font-family:'Playfair Display',serif;color:var(--green);font-size:21px}
+.logo small{display:block;font-size:10px;letter-spacing:3px;color:var(--gold)}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a{font-size:13px;font-weight:700;color:#36463e;transition:.3s}
+.nav-links a:hover{color:var(--gold)}
+.menu-btn{display:none;background:none;border:0;font-size:28px;color:var(--green);cursor:pointer}
+/* HERO */
+.hero{
+ min-height:650px;display:flex;align-items:center;
+ background:linear-gradient(90deg,rgba(8,29,23,.83),rgba(8,29,23,.23)),
+ url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=2000') center/cover;
+ color:white;
+}
+.hero-content{max-width:720px;padding:90px 0}
+.hero-tag{
+ color:var(--gold);letter-spacing:4px;text-transform:uppercase;
+ font-size:13px;font-weight:800
+}
+.hero h1{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(43px,7vw,78px);line-height:1.12;margin:20px 0
+}
+.hero h1 span{color:var(--gold)}
+.hero p{max-width:600px;color:#eee;font-size:17px;margin-bottom:30px}
+.hero-buttons{display:flex;gap:14px;flex-wrap:wrap}
+/* QUICK INFO */
+.quick-info{
+ background:var(--green);color:white;padding:25px 0
+}
+.info-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.info-item{display:flex;align-items:center;gap:13px}
+.info-item .icon{font-size:28px;color:var(--gold)}
+.info-item h4{font-size:14px}
+.info-item p{font-size:12px;color:#c9d4cc}
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-images{position:relative;padding:0 30px 30px 0}
+.about-images img{height:460px;object-fit:cover;border-radius:8px}
+.about-small{
+ position:absolute;bottom:0;right:0;width:48%;height:200px;
+ border:8px solid var(--cream)
+}
+.about-small img{height:100%}
+.about-text h2{
+ font-family:'Playfair Display',serif;font-size:42px;
+ color:var(--green);line-height:1.2;margin:15px 0
+}
+.about-text p{color:var(--gray);margin-bottom:17px}
+.owner{
+ margin-top:25px;border-left:4px solid var(--gold);
+ padding:12px 18px;background:white
+}
+.owner strong{color:var(--green);font-size:17px}
+.owner small{display:block;color:var(--gold);letter-spacing:2px;text-transform:lowercase}
+/* FACILITIES */
+.facilities{background:#eef1eb}
+.facility-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.facility-card{
+ background:white;border-radius:8px;overflow:hidden;
+ box-shadow:var(--shadow);transition:.3s
+}
+.facility-card:hover{transform:translateY(-8px)}
+.facility-card img{height:190px;object-fit:cover}
+.facility-body{padding:19px}
+.facility-body h3{color:var(--green);font-size:18px;margin-bottom:7px}
+.facility-body p{font-size:13px;color:var(--gray)}
+/* ROOMS */
+.room-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.room-card{
+ background:white;border-radius:9px;overflow:hidden;box-shadow:var(--shadow)
+}
+.room-card img{height:240px;object-fit:cover;transition:.5s}
+.room-card:hover img{transform:scale(1.05)}
+.room-image{overflow:hidden}
+.room-body{padding:24px}
+.room-body h3{font-family:'Playfair Display',serif;color:var(--green);font-size:23px}
+.room-body p{color:var(--gray);font-size:14px;margin:10px 0}
+.room-features{display:flex;gap:15px;flex-wrap:wrap;margin:15px 0;color:#68736b;font-size:12px}
+.room-price{color:var(--gold);font-weight:800;margin:12px 0}
+/* GALLERY */
+.gallery{background:var(--dark)}
+.gallery .section-heading h2{color:white}
+.gallery .section-heading p{color:#bdc9c1}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gallery-grid img{
+ height:230px;object-fit:cover;border-radius:5px;
+ transition:.4s
+}
+.gallery-grid img:hover{transform:scale(1.03);opacity:.85}
+.gallery-grid .tall{height:300px}
+/* BOOKING */
+.booking{background:var(--green);color:white}
+.booking .section-heading h2{color:white}
+.booking .section-heading p{color:#d1d9d3}
+.booking-form{
+ background:white;color:#24352c;padding:35px;border-radius:10px;
+ display:grid;grid-template-columns:repeat(2,1fr);gap:20px;
+ max-width:900px;margin:auto
+}
+.field label{display:block;font-size:13px;font-weight:800;margin-bottom:7px}
+.field input,.field select,.field textarea{
+ width:100%;padding:13px;border:1px solid #ddd;
+ border-radius:5px;background:#fafafa;outline:none
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}
+.field.full{grid-column:1/-1}
+.booking-form button{grid-column:1/-1;width:100%}
+/* WHY US */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.why-card{text-align:center;padding:30px 22px;background:white;border-radius:8px;box-shadow:var(--shadow)}
+.why-card .big-icon{font-size:37px;color:var(--gold)}
+.why-card h3{color:var(--green);margin:12px 0}
+.why-card p{font-size:13px;color:var(--gray)}
+/* NARAN */
+.destination{
+ background:linear-gradient(rgba(8,28,22,.76),rgba(8,28,22,.76)),
+ url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800') center/cover;
+ color:white;text-align:center
+}
+.destination h2{
+ font-family:'Playfair Display',serif;font-size:45px;margin-bottom:15px
+}
+.destination p{max-width:750px;margin:0 auto 25px;color:#eee}
+/* REVIEWS */
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review{
+ padding:27px;background:white;box-shadow:var(--shadow);border-radius:8px
+}
+.stars{color:var(--gold);letter-spacing:3px}
+.review p{color:var(--gray);font-size:14px;margin:13px 0}
+.review h4{color:var(--green)}
+.review small{color:var(--gold)}
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact-info h3{font-family:'Playfair Display',serif;color:var(--green);font-size:29px;margin-bottom:20px}
+.contact-item{display:flex;gap:15px;margin:20px 0}
+.contact-item .contact-icon{font-size:24px;color:var(--gold)}
+.contact-item h4{color:var(--green)}
+.contact-item p{color:var(--gray);font-size:14px}
+.map-frame{width:100%;height:370px;border:0;border-radius:8px}
+/* FOOTER */
+footer{background:#0b211a;color:white;padding:60px 0 20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+footer h3{font-family:'Playfair Display',serif;margin-bottom:18px;color:var(--gold)}
+footer p,footer li{font-size:13px;color:#bdc9c1;margin-bottom:10px}
+footer ul{list-style:none}
+footer a:hover{color:var(--gold)}
+.footer-bottom{
+ border-top:1px solid #34483e;margin-top:35px;padding-top:20px;
+ text-align:center;font-size:12px;color:#aebbb2
+}
+.whatsapp{
+ position:fixed;right:22px;bottom:22px;z-index:999;
+ background:#20bd65;color:white;width:58px;height:58px;
+ border-radius:50%;display:grid;place-items:center;
+ font-size:29px;box-shadow:0 5px 20px #0003
+}
+.back-top{
+ position:fixed;left:22px;bottom:22px;background:var(--gold);
+ color:#142c21;width:42px;height:42px;border-radius:50%;
+ display:grid;place-items:center;z-index:999;font-weight:900
+}
+.notice{text-align:center;color:var(--gray);font-size:12px;margin-top:12px}
+/* RESPONSIVE */
+@media(max-width:1000px){
+ .nav-links{gap:13px}
+ .facility-grid{grid-template-columns:repeat(2,1fr)}
+ .info-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+ .menu-btn{display:block}
+ .nav-links{
+  display:none;position:absolute;top:82px;left:0;width:100%;
+  background:white;padding:25px;flex-direction:column;
+  align-items:flex-start;box-shadow:var(--shadow)
+ }
+ .nav-links.active{display:flex}
+ .hero{min-height:570px}
+ .about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}
+ .room-grid,.review-grid{grid-template-columns:1fr}
+ .why-grid{grid-template-columns:1fr 1fr}
+ .gallery-grid{grid-template-columns:repeat(2,1fr)}
+ .gallery-grid img,.gallery-grid .tall{height:190px}
+ .footer-grid{grid-template-columns:1fr}
+ .about-images img{height:350px}
+ .booking-form{grid-template-columns:1fr;padding:23px}
+ .field.full,.booking-form button{grid-column:auto}
+}
+@media(max-width:480px){
+ .facility-grid,.info-grid,.why-grid{grid-template-columns:1fr}
+ .hero h1{font-size:43px}
+ .topbar .container{justify-content:center;text-align:center}
+ .section{padding:65px 0}
+ .logo h2{font-size:17px}
 }
 </style>
 </head>
 
 <body>
 
+<div class="topbar">
+ <div class="container">
+  <span>📍 Naran Bypass Road, Naran, Pakistan</span>
+  <span>🏔️ Welcome to Afaq Hills Hotel</span>
+ </div>
+</div>
+
 <header>
-<div class="logo">AFAQ HILLS HOTEL</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#rooms">Rooms</a>
-<a href="#facilities">Facilities</a>
-<a href="#gallery">Gallery</a>
-<a href="#contact">Contact</a>
-</nav>
+ <nav class="navbar container">
+  <a href="#home" class="logo">
+   <div class="logo-icon">🏔️</div>
+   <div>
+    <h2>AFAQ HILLS HOTEL</h2>
+    <small>NARAN • PAKISTAN</small>
+   </div>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  <ul class="nav-links" id="navLinks">
+   <li><a href="#home">Home</a></li>
+   <li><a href="#about">About</a></li>
+   <li><a href="#facilities">Facilities</a></li>
+   <li><a href="#rooms">Rooms</a></li>
+   <li><a href="#gallery">Gallery</a></li>
+   <li><a href="#booking">Booking</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul>
+ </nav>
 </header>
 
-<div class="hero" id="home">
-<div>
-<h1>WELCOME TO<br>AFAQ HILLS HOTEL NARAN</h1>
-<p>Experience Comfort, Luxury & Beautiful Mountain Views</p>
-<p>Your Perfect Stay in the Heart of Naran Valley</p>
-<a class="btn" href="https://wa.me/923440933363">BOOK YOUR ROOM</a>
-<a class="btn" href="#rooms">EXPLORE ROOMS</a>
-</div>
-</div>
-
-<section id="about">
-<h2 class="heading">ABOUT OUR HOTEL</h2>
-<p class="sub">Welcome to Afaq Hills Hotel Naran</p>
-<div class="about">
-<p>
-Discover a beautiful and comfortable stay at
-<b>Afaq Hills Hotel Naran</b>. Located in the beautiful
-Naran Valley, our hotel welcomes families, couples
-and travelers looking for a relaxing mountain holiday.
-</p>
-<p>
-Enjoy comfortable accommodation, friendly hospitality,
-beautiful surroundings and a memorable experience.
-We aim to make your visit to Naran special and enjoyable.
-</p>
-<br>
-<h3>YOUR COMFORT IS OUR PRIORITY</h3>
-</div>
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="hero-tag">Experience the beauty of Naran</div>
+   <h1>Welcome to<br><span>Afaq Hills Hotel</span></h1>
+   <p>
+    Discover comfort, hospitality and beautiful mountain surroundings.
+    Enjoy a relaxing stay with your family in the heart of Naran Valley,
+    Pakistan.
+   </p>
+   <div class="hero-buttons">
+    <a href="#booking" class="btn">Book Your Stay</a>
+    <a href="#about" class="btn btn-outline">Explore Hotel</a>
+   </div>
+  </div>
+ </div>
 </section>
 
-<section id="rooms" style="background:#eaf0eb">
-<h2 class="heading">OUR ROOMS</h2>
-<p class="sub">Comfortable accommodation for every guest</p>
-<div class="cards">
-<div class="card">
-<img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=700">
-<h3>Deluxe Room</h3>
-<p>Beautiful and comfortable room for a relaxing stay.</p>
-</div>
-<div class="card">
-<img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=700">
-<h3>Family Room</h3>
-<p>Spacious accommodation for families and loved ones.</p>
-</div>
-<div class="card">
-<img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700">
-<h3>Luxury Room</h3>
-<p>Enjoy a stylish and peaceful hotel experience.</p>
-</div>
-</div>
+<!-- QUICK INFORMATION -->
+<section class="quick-info">
+ <div class="container info-grid">
+  <div class="info-item">
+   <span class="icon">🏔️</span>
+   <div><h4>Mountain Destination</h4><p>Beautiful Naran Valley</p></div>
+  </div>
+  <div class="info-item">
+   <span class="icon">🛏️</span>
+   <div><h4>Comfortable Rooms</h4><p>Relax and enjoy your stay</p></div>
+  </div>
+  <div class="info-item">
+   <span class="icon">👨‍👩‍👧‍👦</span>
+   <div><h4>Family Friendly</h4><p>Welcoming environment</p></div>
+  </div>
+  <div class="info-item">
+   <span class="icon">📍</span>
+   <div><h4>Great Location</h4><p>Naran Bypass Road</p></div>
+  </div>
+ </div>
 </section>
 
-<section id="facilities">
-<h2 class="heading">HOTEL FACILITIES</h2>
-<p class="sub">Everything you need for a comfortable stay</p>
-<div class="cards">
-<div class="card facility">
-<img src="https://images.unsplash.com/photo-1558008258-3256797b43f3?w=700">
-<h3>24/7 Electricity</h3><p>Electricity availability for guest comfort.</p>
-</div>
-<div class="card facility">
-<img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=700">
-<h3>Free Wi-Fi</h3><p>Internet connectivity for our guests.</p>
-</div>
-<div class="card facility">
-<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=700">
-<h3>24/7 Security</h3><p>Security arrangements for peace of mind.</p>
-</div>
-<div class="card facility">
-<img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700">
-<h3>Room Service</h3><p>Convenient room service for guests.</p>
-</div>
-<div class="card facility">
-<img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=700">
-<h3>Family Rooms</h3><p>Comfortable accommodation for families.</p>
-</div>
-<div class="card facility">
-<img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=700">
-<h3>Car Parking</h3><p>Parking facility for visiting guests.</p>
-</div>
-<div class="card facility">
-<img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=700">
-<h3>Hot Water</h3><p>Hot water facility for guest convenience.</p>
-</div>
-<div class="card facility">
-<img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=700">
-<h3>Housekeeping</h3><p>Clean and well-maintained rooms.</p>
-</div>
-<div class="card facility">
-<img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=700">
-<h3>Reception</h3><p>Guest assistance and reception services.</p>
-</div>
-<div class="card facility">
-<img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=700">
-<h3>Mountain Views</h3><p>Enjoy the natural beauty of Naran.</p>
-</div>
-</div>
+<!-- ABOUT HOTEL -->
+<section class="section" id="about">
+ <div class="container about-grid">
+  <div class="about-images">
+   <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=1000" alt="Beautiful mountain hotel">
+   <div class="about-small">
+    <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=700" alt="Mountain landscape">
+   </div>
+  </div>
+  <div class="about-text">
+   <span style="color:#c9a66b;font-weight:800;letter-spacing:3px">ABOUT OUR HOTEL</span>
+   <h2>A Peaceful Stay in the Heart of Naran</h2>
+   <p>
+    Welcome to Afaq Hills Hotel, a welcoming destination for visitors
+    exploring the natural beauty of Naran and Kaghan Valley.
+   </p>
+   <p>
+    Our goal is to provide guests with a comfortable environment,
+    friendly hospitality and a memorable experience. Whether you are
+    travelling with family or friends, we want your visit to be enjoyable.
+   </p>
+   <p>
+    Enjoy the beautiful surroundings, explore the valley and make
+    unforgettable memories during your stay.
+   </p>
+   <div class="owner">
+    <strong>Zeeshan Farooq</strong>
+    <small>proprietor</small>
+   </div>
+   <br>
+   <a href="#contact" class="btn">Contact Us</a>
+  </div>
+ </div>
 </section>
 
-<section id="gallery" style="background:#eaf0eb">
-<h2 class="heading">HOTEL GALLERY</h2>
-<p class="sub">Explore beautiful views and comfortable interiors</p>
-<div class="gallery">
-<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=700">
-<img src="https://images.unsplash.com/photo-1518732714860-b62714ce0c59?w=700">
-<img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?w=700">
-<img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=700">
-<img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=700">
-<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700">
-</div>
+<!-- HOTEL FACILITIES -->
+<section class="section facilities" id="facilities">
+ <div class="container">
+  <div class="section-heading">
+   <span>OUR SERVICES</span>
+   <h2>Hotel Facilities</h2>
+   <p>Enjoy convenient services and facilities designed to make your visit comfortable.</p>
+  </div>
+
+  <div class="facility-grid">
+
+   <div class="facility-card">
+    <img src="https://images.unsplash.com/photo-1558008258-3256797b43f3?w=700" alt="Hotel security">
+    <div class="facility-body">
+     <h3>🛡️ Security</h3>
+     <p>A welcoming environment with attention to guest safety and security.</p>
+    </div>
+   </div>
+
+   <div class="facility-card">
+    <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=700" alt="WiFi internet">
+    <div class="facility-body">
+     <h3>📶 Free Wi-Fi</h3>
+     <p>Internet connectivity to help guests stay connected.</p>
+    </div>
+   </div>
+
+   <div class="facility-card">
+    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=700" alt="Room service">
+    <div class="facility-body">
+     <h3>🛎️ Room Service</h3>
+     <p>Guest assistance and room service for a convenient stay.</p>
+    </div>
+   </div>
+
+   <div class="facility-card">
+    <img src="https://images.unsplash.com/photo-1473341304170-971696b5b3c1?w=700" alt="Electricity">
+    <div class="facility-body">
+     <h3>💡 24/7 Electricity</h3>
+     <p>Electricity arrangements for guest comfort. Please confirm availability.</p>
+    </div>
+   </div>
+
+   <div class="facility-card">
+    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700" alt="Comfortable beds">
+    <div class="facility-body">
+     <h3>🛏️ Comfortable Rooms</h3>
+     <p>Relax in a comfortable and welcoming room environment.</p>
+    </div>
+   </div>
+
+   <div class="facility-card">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700" alt="Parking">
+    <div class="facility-body">
+     <h3>🚗 Parking</h3>
+     <p>Parking arrangements for guests travelling by car.</p>
+    </div>
+   </div>
+
+   <div class="facility-card">
+    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=700" alt="Clean environment">
+    <div class="facility-body">
+     <h3>✨ Clean Environment</h3>
+     <p>We value cleanliness and a pleasant guest experience.</p>
+    </div>
+   </div>
+
+   <div class="facility-card">
+    <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=700" alt="Family accommodation">
+    <div class="facility-body">
+     <h3>👨‍👩‍👧 Family Stay</h3>
+     <p>A welcoming accommodation option for families and travellers.</p>
+    </div>
+   </div>
+
+  </div>
+ </div>
 </section>
 
-<section id="booking">
-<h2 class="heading">ONLINE ROOM BOOKING</h2>
-<p class="sub">Book Your Perfect Stay at Afaq Hills Hotel Naran</p>
+<!-- ROOMS -->
+<section class="section" id="rooms">
+ <div class="container">
+  <div class="section-heading">
+   <span>ACCOMMODATION</span>
+   <h2>Explore Our Rooms</h2>
+   <p>Choose a room category that suits your travel requirements.</p>
+  </div>
 
-<div style="max-width:550px;margin:auto;background:white;
-padding:30px;border-radius:15px;box-shadow:0 5px 25px #0002">
+  <div class="room-grid">
 
-<form onsubmit="bookRoom(event)">
-<input id="name" placeholder="Your Full Name" required
-style="width:100%;padding:14px;margin:8px 0;border:1px solid #ddd;border-radius:6px">
+   <div class="room-card">
+    <div class="room-image">
+     <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900" alt="Standard hotel room">
+    </div>
+    <div class="room-body">
+     <h3>Standard Room</h3>
+     <p>A comfortable accommodation option for guests looking for a simple and relaxing stay.</p>
+     <div class="room-features">
+      <span>🛏️ Comfortable Bed</span>
+      <span>🚿 Bathroom</span>
+      <span>📺 TV</span>
+     </div>
+     <div class="room-price">Price: Contact for Rates</div>
+     <a href="#booking" class="btn">Book Now</a>
+    </div>
+   </div>
 
-<input id="phone" type="tel" placeholder="Your Phone Number" required
-style="width:100%;padding:14px;margin:8px 0;border:1px solid #ddd;border-radius:6px">
+   <div class="room-card">
+    <div class="room-image">
+     <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900" alt="Deluxe hotel room">
+    </div>
+    <div class="room-body">
+     <h3>Deluxe Room</h3>
+     <p>An upgraded room option designed for guests who appreciate extra comfort.</p>
+     <div class="room-features">
+      <span>🛏️ Spacious Room</span>
+      <span>🚿 Bathroom</span>
+      <span>📶 Wi-Fi</span>
+     </div>
+     <div class="room-price">Price: Contact for Rates</div>
+     <a href="#booking" class="btn">Book Now</a>
+    </div>
+   </div>
 
-<label>Check-in Date</label>
-<input id="checkin" type="date" required
-style="width:100%;padding:14px;margin:8px 0;border:1px solid #ddd;border-radius:6px">
+   <div class="room-card">
+    <div class="room-image">
+     <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=900" alt="Family hotel room">
+    </div>
+    <div class="room-body">
+     <h3>Family Room</h3>
+     <p>A room category intended for families and guests travelling together.</p>
+     <div class="room-features">
+      <span>👨‍👩‍👧 Family Stay</span>
+      <span>🛏️ Multiple Beds</span>
+      <span>🚿 Bathroom</span>
+     </div>
+     <div class="room-price">Price: Contact for Rates</div>
+     <a href="#booking" class="btn">Book Now</a>
+    </div>
+   </div>
 
-<label>Check-out Date</label>
-<input id="checkout" type="date" required
-style="width:100%;padding:14px;margin:8px 0;border:1px solid #ddd;border-radius:6px">
-
-<select id="room" required
-style="width:100%;padding:14px;margin:8px 0;border:1px solid #ddd;border-radius:6px">
-<option value="">Select Room Type</option>
-<option>Deluxe Room</option>
-<option>Family Room</option>
-<option>Luxury Room</option>
-</select>
-
-<input id="guests" type="number" min="1" placeholder="Number of Guests" required
-style="width:100%;padding:14px;margin:8px 0;border:1px solid #ddd;border-radius:6px">
-
-<button type="submit"
-style="width:100%;padding:16px;background:#173c2d;
-color:white;border:0;border-radius:6px;font-size:17px;
-font-weight:bold;margin-top:15px;cursor:pointer">
-BOOK NOW
-</button>
-</form>
-</div>
+  </div>
+ </div>
 </section>
 
-<script>
-function bookRoom(e){
-e.preventDefault();
-let msg="AFAQ HILLS HOTEL NARAN BOOKING%0A"+
-"Name: "+document.getElementById("name").value+"%0A"+
-"Phone: "+document.getElementById("phone").value+"%0A"+
-"Check-in: "+document.getElementById("checkin").value+"%0A"+
-"Check-out: "+document.getElementById("checkout").value+"%0A"+
-"Room: "+document.getElementById("room").value+"%0A"+
-"Guests: "+document.getElementById("guests").value;
-window.open("https://wa.me/923440933363?text="+msg,"_blank");
-}
-</script>
+<!-- GALLERY -->
+<section class="section gallery" id="gallery">
+ <div class="container">
+  <div class="section-heading">
+   <span>PHOTO COLLECTION</span>
+   <h2>Explore the Beauty</h2>
+   <p>Discover the beautiful atmosphere of the mountains and hotel-style accommodation.</p>
+  </div>
 
-<section class="contact" id="contact">
-<h2 class="heading">CONTACT & BOOKING</h2>
-<p><b>AFAQ HILLS HOTEL NARAN</b></p>
-<p>Address: By Pass Road, Near by Jovial Gold Hotel, Naran</p>
-<p>Phone: 0344-0933363</p>
-<p>Location: Naran, Kaghan Valley, Pakistan</p>
-<a class="btn" href="tel:03440933363">CALL NOW</a>
-<a class="btn" href="https://wa.me/923440933363">WHATSAPP BOOKING</a>
+  <div class="gallery-grid">
+   <img class="tall" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=800" alt="Mountain scenery">
+   <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?w=800" alt="Mountain cabin">
+   <img class="tall" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800" alt="Mountain view">
+   <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=800" alt="Nature">
+   <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800" alt="Bedroom">
+   <img class="tall" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=800" alt="Beautiful landscape">
+   <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=800" alt="Hotel interior">
+  </div>
+ </div>
 </section>
 
+<!-- BOOKING FORM -->
+<section class="section booking" id="booking">
+ <div class="container">
+  <div class="section-heading">
+   <span>RESERVATION</span>
+   <h2>Book Your Stay</h2>
+   <p>Send your booking request directly through WhatsApp.</p>
+  </div>
+
+  <form class="booking-form" id="bookingForm">
+
+   <div class="field">
+    <label for="guestName">Full Name</label>
+    <input type="text" id="guestName" placeholder="Enter your name" required>
+   </div>
+
+   <div class="field">
+    <label for="guestPhone">Phone Number</label>
+    <input type="tel" id="guestPhone" placeholder="03XXXXXXXXX" required>
+   </div>
+
+   <div class="field">
+    <label for="checkin">Check-in Date</label>
+    <input type="date" id="checkin" required>
+   </div>
+
+   <div class="field">
+    <label for="checkout">Check-out Date</label>
+    <input type="date" id="checkout" required>
+   </div>
+
+   <div class="field">
+    <label for="roomType">Select Room</label>
+    <select id="roomType" required>
+     <option value="">Choose Room Type</option>
+     <option>Standard Room</option>
+     <option>Deluxe Room</option>
+     <option>Family Room</option>
+    </select>
+   </div>
+
+   <div class="field">
+    <label for="guests">Number of Guests</label>
+    <select id="guests" required>
+     <option value="">Select Guests</option>
+     <option>1 Guest</option>
+     <option>2 Guests</option>
+     <option>3 Guests</option>
+     <option>4 Guests</option>
+     <option>5 Guests</option>
+     <option>6 or More Guests</option>
+    </select>
+   </div>
+
+   <div class="field full">
+    <label for="message">Additional Information</label>
+    <textarea id="message" rows="4" placeholder="Write your requirements here..."></textarea>
+   </div>
+
+   <button type="submit" class="btn">Send Booking Request on WhatsApp</button>
+   <p class="notice">Your request will be sent for confirmation. Room availability and rates must be confirmed by hotel management.</p>
+
+  </form>
+ </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section">
+ <div class="container">
+  <div class="section-heading">
+   <span>OUR COMMITMENT</span>
+   <h2>Why Choose Afaq Hills Hotel?</h2>
+   <p>We aim to make your journey to Naran a pleasant and memorable experience.</p>
+  </div>
+
+  <div class="why-grid">
+   <div class="why-card">
+    <div class="big-icon">🏔️</div>
+    <h3>Beautiful Destination</h3>
+    <p>Explore the wonderful natural surroundings of Naran Valley.</p>
+   </div>
+
+   <div class="why-card">
+    <div class="big-icon">🤝</div>
+    <h3>Guest Hospitality</h3>
+    <p>We value friendly service and a welcoming atmosphere.</p>
+   </div>
+
+   <div class="why-card">
+    <div class="big-icon">👨‍👩‍👧</div>
+    <h3>Family Accommodation</h3>
+    <p>Room options for different types of travellers and families.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- NARAN DESTINATION -->
+<section class="section destination">
+ <div class="container">
+  <h2>Discover Naran Valley</h2>
+  <p>
+   Naran is famous for its beautiful mountains, rivers, green valleys
+   and amazing natural scenery. Explore the surrounding attractions
+   and enjoy the unforgettable beauty of northern Pakistan.
+  </p>
+  <a href="https://www.google.com/maps/search/?api=1&query=Naran+Kaghan+Pakistan" target="_blank" class="btn">Explore Naran on Map</a>
+ </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+ <div class="container">
+  <div class="section-heading">
+   <span>GUEST EXPERIENCE</span>
+   <h2>Guest Feedback</h2>
+   <p>We welcome feedback from our guests to help improve our services.</p>
+  </div>
+
+  <div class="review-grid">
+   <div class="review">
+    <div class="stars">★★★★★</div>
+    <p>"A memorable stay in the beautiful surroundings of Naran. Hospitality and comfort make a difference."</p>
+    <h4>Guest Review</h4>
+    <small>Hotel Visitor</small>
+   </div>
+
+   <div class="review">
+    <div class="stars">★★★★★</div>
+    <p>"A beautiful destination for travellers who want to explore the natural beauty of the valley."</p>
+    <h4>Guest Review</h4>
+    <small>Hotel Visitor</small>
+   </div>
+
+   <div class="review">
+    <div class="stars">★★★★★</div>
+    <p>"A welcoming place to stay while enjoying a trip to Naran with family and friends."</p>
+    <h4>Guest Review</h4>
+    <small>Hotel Visitor</small>
+   </div>
+  </div>
+  <p class="notice">Sample review layout. Replace these examples with genuine guest reviews before publishing.</p>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+ <div class="container">
+  <div class="section-heading">
+   <span>GET IN TOUCH</span>
+   <h2>Contact Afaq Hills Hotel</h2>
+   <p>Contact us for room information, availability and reservations.</p>
+  </div>
+
+  <div class="contact-grid">
+   <div class="contact-info">
+    <h3>We Are Here to Help You</h3>
+
+    <div class="contact-item">
+     <span class="contact-icon">📍</span>
+     <div>
+      <h4>Hotel Address</h4>
+      <p>NARAN BY PASS ROAD NEAR BY JOVIAL GOLD HOTEL NARAN, Pakistan</p>
+     </div>
+    </div>
+
+    <div class="contact-item">
+     <span class="contact-icon">👤</span>
+     <div>
+      <h4>Proprietor</h4>
+      <p>Zeeshan Farooq</p>
+     </div>
+    </div>
+
+    <div class="contact-item">
+     <span class="contact-icon">🏨</span>
+     <div>
+      <h4>Hotel Name</h4>
+      <p>Afaq Hills Hotel - Naran</p>
+     </div>
+    </div>
+
+    <div class="contact-item">
+     <span class="contact-icon">💬</span>
+     <div>
+      <h4>Booking & Information</h4>
+      <p>Contact hotel management through WhatsApp.</p>
+     </div>
+    </div>
+
+    <a href="https://www.google.com/maps/search/?api=1&query=Naran+Bypass+Road+near+Jovial+Gold+Hotel+Naran" target="_blank" class="btn">Get Directions</a>
+   </div>
+
+   <div>
+    <iframe class="map-frame"
+     src="https://maps.google.com/maps?q=Naran%20Bypass%20Road%20Naran&t=&z=14&ie=UTF8&iwloc=&output=embed"
+     loading="lazy"
+     title="Map of Naran">
+    </iframe>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- FOOTER -->
 <footer>
-<p>© 2026 <span>AFAQ HILLS HOTEL NARAN</span></p>
-<p>Designed for Comfort, Hospitality & Beautiful Memories</p>
+ <div class="container">
+  <div class="footer-grid">
+
+   <div>
+    <h3>Afaq Hills Hotel</h3>
+    <p>
+     Welcome to Afaq Hills Hotel, Naran. Our aim is to provide
+     a comfortable and welcoming stay for visitors exploring
+     the natural beauty of northern Pakistan.
+    </p>
+    <p>🏔️ Naran, Khyber Pakhtunkhwa, Pakistan</p>
+   </div>
+
+   <div>
+    <h3>Quick Links</h3>
+    <ul>
+     <li><a href="#home">Home</a></li>
+     <li><a href="#about">About Us</a></li>
+     <li><a href="#facilities">Facilities</a></li>
+     <li><a href="#rooms">Our Rooms</a></li>
+     <li><a href="#gallery">Gallery</a></li>
+    </ul>
+   </div>
+
+   <div>
+    <h3>Useful Links</h3>
+    <ul>
+     <li><a href="#booking">Book a Room</a></li>
+     <li><a href="#reviews">Guest Feedback</a></li>
+     <li><a href="#contact">Contact Us</a></li>
+     <li><a href="https://www.google.com/maps/search/?api=1&query=Naran+Pakistan" target="_blank">Naran Location</a></li>
+    </ul>
+   </div>
+
+  </div>
+
+  <div class="footer-bottom">
+   <p>© <span id="year"></span> Afaq Hills Hotel - Naran. All Rights Reserved.</p>
+   <p>Designed with ❤️ for Afaq Hills Hotel</p>
+   <p>Proprietor: Zeeshan Farooq</p>
+  </div>
+ </div>
 </footer>
 
-<a href="https://wa.me/923440933363"
-style="position:fixed;bottom:20px;right:20px;background:#25D366;
-color:white;padding:15px 19px;border-radius:50px;
-text-decoration:none;font-weight:bold;z-index:99">
-WhatsApp
-</a>
+<a class="whatsapp" id="whatsappButton" href="#" target="_blank" aria-label="WhatsApp">◉</a>
+<a class="back-top" href="#home" aria-label="Back to top">↑</a>
+
+<script>
+/* MOBILE NAVIGATION */
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+ navLinks.classList.toggle("active");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+ link.addEventListener("click", () => {
+  navLinks.classList.remove("active");
+ });
+});
+
+/* FOOTER YEAR */
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* HOTEL WHATSAPP NUMBER
+   Replace this example with the hotel's real number.
+   Format: 92 followed by mobile number without first zero.
+*/
+const HOTEL_WHATSAPP = "923000000000";
+
+const whatsappButton = document.getElementById("whatsappButton");
+
+const generalMessage = encodeURIComponent(
+ "Assalam o Alaikum! I want information about Afaq Hills Hotel Naran."
+);
+
+whatsappButton.href =
+ "https://wa.me/" + HOTEL_WHATSAPP + "?text=" + generalMessage;
+
+/* BOOKING FORM */
+document.getElementById("bookingForm").addEventListener("submit", function(event) {
+ event.preventDefault();
+
+ const name = document.getElementById("guestName").value.trim();
+ const phone = document.getElementById("guestPhone").value.trim();
+ const checkin = document.getElementById("checkin").value;
+ const checkout = document.getElementById("checkout").value;
+ const room = document.getElementById("roomType").value;
+ const guests = document.getElementById("guests").value;
+ const message = document.getElementById("message").value.trim();
+
+ if (!name || !phone || !checkin || !checkout || !room || !guests) {
+  alert("Please complete all required fields.");
+  return;
+ }
+
+ if (new Date(checkout) <= new Date(checkin)) {
+  alert("Check-out date must be after check-in date.");
+  return;
+ }
+
+ const bookingMessage =
+  "Assalam o Alaikum! I want to book a room at Afaq Hills Hotel Naran.%0A%0A" +
+  "Name: " + encodeURIComponent(name) + "%0A" +
+  "Phone: " + encodeURIComponent(phone) + "%0A" +
+  "Check-in: " + encodeURIComponent(checkin) + "%0A" +
+  "Check-out: " + encodeURIComponent(checkout) + "%0A" +
+  "Room Type: " + encodeURIComponent(room) + "%0A" +
+  "Guests: " + encodeURIComponent(guests) + "%0A" +
+  "Additional Information: " + encodeURIComponent(message);
+
+ const bookingURL =
+  "https://wa.me/" + HOTEL_WHATSAPP + "?text=" + bookingMessage;
+
+ window.open(bookingURL, "_blank");
+});
+
+/* SET MINIMUM CHECK-IN DATE */
+const today = new Date().toISOString().split("T")[0];
+document.getElementById("checkin").min = today;
+document.getElementById("checkout").min = today;
+
+document.getElementById("checkin").addEventListener("change", function() {
+ document.getElementById("checkout").min = this.value;
+});
+
+/* SIMPLE IMAGE FALLBACK */
+document.querySelectorAll("img").forEach(img => {
+ img.addEventListener("error", function() {
+  this.style.background = "#e5e9e3";
+  this.alt = "Hotel image temporarily unavailable";
+ });
+});
+</script>
 
 </body>
 </html>
